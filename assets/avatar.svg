@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Seda DEREKÖY Avatar">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#0f4c5c" />
+      <stop offset="60%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </radialGradient>
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e222d" />
+      <stop offset="100%" stop-color="#0f1117" />
+    </linearGradient>
+    <linearGradient id="blazerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#25344f" />
+      <stop offset="100%" stop-color="#162033" />
+    </linearGradient>
+  </defs>
+
+  <!-- Arka Plan -->
+  <rect width="256" height="256" fill="url(#bgGrad)" />
+  <circle cx="128" cy="116" r="88" fill="#38bdf8" fill-opacity="0.06" />
+
+  <!-- Arka Saç Katmanı (Siyah, hafif dalgalı) -->
+  <path
+    d="M128 34
+       C84 34, 62 66, 60 112
+       C58 144, 52 170, 62 194
+       C72 204, 88 202, 94 192
+       L162 192
+       C168 202, 184 204, 194 194
+       C204 170, 198 144, 196 112
+       C194 66, 172 34, 128 34 Z"
+    fill="url(#hairGrad)"
+  />
+
+  <!-- Omuzlar & Kıyafet -->
+  <path
+    d="M36 256
+       C40 218, 66 196, 102 192
+       L154 192
+       C190 196, 216 218, 220 256 Z"
+    fill="url(#blazerGrad)"
+  />
+  <!-- İç Tişört / Bluz -->
+  <path
+    d="M102 192
+       Q128 214 154 192
+       L146 256
+       L110 256 Z"
+    fill="#eef2f6"
+  />
+  <!-- Ceket Yakaları -->
+  <path d="M102 192 L116 244 L96 226 L90 202 Z" fill="#2e405e" />
+  <path d="M154 192 L140 244 L160 226 L166 202 Z" fill="#2e405e" />
+
+  <!-- Boyun ve Çene Gölgesi -->
+  <path
+    d="M111 160 L145 160 L147 196 Q128 210 109 196 Z"
+    fill="#f8d8c4"
+  />
+  <path
+    d="M111 162 Q128 182 145 162 L145 174 Q128 188 111 174 Z"
+    fill="#e5b89e"
+  />
+
+  <!-- Kulaklar -->
+  <ellipse cx="81" cy="126" rx="7" ry="11" fill="#f4ccb4" />
+  <ellipse cx="175" cy="126" rx="7" ry="11" fill="#f4ccb4" />
+
+  <!-- Yüz (Beyaz ten) -->
+  <path
+    d="M82 106
+       C82 72, 102 58, 128 58
+       C154 58, 174 72, 174 106
+       C174 138, 160 162, 140 171
+       C133 174, 123 174, 116 171
+       C96 162, 82 138, 82 106 Z"
+    fill="#fde4d4"
+  />
+
+  <!-- Yanak Allığı -->
+  <ellipse cx="97" cy="135" rx="11" ry="6.5" fill="#f39c92" fill-opacity="0.32" />
+  <ellipse cx="159" cy="135" rx="11" ry="6.5" fill="#f39c92" fill-opacity="0.32" />
+
+  <!-- Kaşlar -->
+  <path d="M95 104 Q106 99 117 103" fill="none" stroke="#1b1d24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M139 103 Q150 99 161 104" fill="none" stroke="#1b1d24" stroke-width="3.2" stroke-linecap="round" />
+
+  <!-- Gözler (Kahverengi gözler) -->
+  <!-- Sol Göz -->
+  <ellipse cx="106" cy="117" rx="10" ry="6.8" fill="#ffffff" />
+  <circle cx="106.5" cy="117" r="6" fill="#5b341a" />
+  <circle cx="106.5" cy="117" r="3.1" fill="#1c1008" />
+  <circle cx="104.2" cy="114.6" r="1.7" fill="#ffffff" />
+  <circle cx="108.4" cy="119" r="0.8" fill="#ffffff" fill-opacity="0.8" />
+  <path d="M95 116.5 Q106 108.5 117 116.5" fill="none" stroke="#18181b" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Sağ Göz -->
+  <ellipse cx="150" cy="117" rx="10" ry="6.8" fill="#ffffff" />
+  <circle cx="149.5" cy="117" r="6" fill="#5b341a" />
+  <circle cx="149.5" cy="117" r="3.1" fill="#1c1008" />
+  <circle cx="147.2" cy="114.6" r="1.7" fill="#ffffff" />
+  <circle cx="151.4" cy="119" r="0.8" fill="#ffffff" fill-opacity="0.8" />
+  <path d="M139 116.5 Q150 108.5 161 116.5" fill="none" stroke="#18181b" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Burun -->
+  <path d="M128 118 Q131 129 128 134 Q125 136 123 134" fill="none" stroke="#dfa78a" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Gülümseme -->
+  <path d="M115 147 Q128 156 141 147" fill="none" stroke="#b95f56" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M119 150 Q128 156 137 150 Q128 153 119 150 Z" fill="#e0887e" fill-opacity="0.65" />
+
+  <!-- Ön Saç & Perçem Çerçevesi -->
+  <path
+    d="M123 48
+       C104 56, 91 74, 83 96
+       C78 114, 77 136, 72 162
+       C65 144, 62 114, 66 88
+       C72 52, 98 36, 128 36
+       C158 36, 184 52, 190 88
+       C194 114, 191 144, 184 162
+       C179 136, 178 114, 173 96
+       C164 72, 146 58, 123 48 Z"
+    fill="url(#hairGrad)"
+  />
+  <!-- Saç Işığı / Doku Çizgileri -->
+  <path d="M88 64 Q74 88 71 124" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="0.55" />
+  <path d="M168 64 Q182 88 185 124" fill="none" stroke="#334155" stroke-width="2" stroke-linecap="round" opacity="0.55" />
+</svg>
